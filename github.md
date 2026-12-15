@@ -23,3 +23,7 @@ git switch main
 <!-- faça isto na main -->
 git merge nomedabranch
 git push origin main
+
+## VERIFICANDO CREDENCIAIS NO WINDOWS
+No iniciar do Windows digite "credenciais"
+clique em "Gerenciador de credenciais"
