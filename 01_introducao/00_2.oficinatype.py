@@ -1,0 +1,12 @@
+print("TIPAGEM NO PYTHON")
+# TYPE()  → identificar a tipagem dos dados
+# print("","",...)
+print("ISTO É UMA STRING:",type("ISTO É UMA STRING"))
+print("O nr 10 é :",type(10))
+print("O número 125.90 é",type(125.90))
+print("True é:",type(True))
+print("-"*60)
+print("A soma de 2 + 2 é:",2+2)
+print("A subtração entre 1500 - 350 é:",1150)
+print("A multiplicação entre 2 * 2 é:",4)
+print("A divisão entre 6 / 3 é:",2)
